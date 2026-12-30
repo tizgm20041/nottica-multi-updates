@@ -1,6 +1,6 @@
 {
-    "version":  "0.4.2",
-    "url":  "https://github.com/tizgm20041/nottica-multi-updates/releases/download/v0.4.2/NotticaMulti-Windows.zip",
-    "sha256":  "54e91213b359183bf254e9b497173904c422858b2f55c0731b1e37780414c854",
-    "notes":  "- Sửa lỗi máy chạy nặng khi mở từ 2 tài khoản Zalo trở lên\n- Giao diện mới, có nền tối trong Cài đặt\n- Ctrl+1 đến Ctrl+9 và Ctrl+Tab để chuyển tài khoản"
+    "version":  "0.4.6",
+    "url":  "https://github.com/tizgm20041/nottica-multi-updates/releases/download/v0.4.6/NotticaMulti-Windows.zip",
+    "sha256":  "97e86e1a689ad1c94abc8785b93750fced82a03de4088bb8412334b4bd084673",
+    "notes":  "- Gửi thông báo: đính kèm được ảnh, video, tệp\n- Sửa lỗi báo lại tin cũ khi đổi cỡ cửa sổ\n- Cuộc trò chuyện đã tắt thông báo trong Zalo thì app không báo nữa\n- Thông báo có ảnh người gửi và tiếng báo (tắt được trong Cài đặt)"
 }
