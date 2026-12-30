@@ -1,6 +1,6 @@
 {
-    "version":  "0.4.1",
-    "url":  "https://github.com/tizgm20041/nottica-multi-updates/releases/download/v0.4.1/NotticaMulti-Windows.zip",
-    "sha256":  "f9484f791587d3d2601a4309d65003157cc3069d0538299ddf114ff398afd9a1",
-    "notes":  "Giao diện mới.\n- Thanh trên gọn hơn, nút ít dùng nằm trong menu ⋯\n- Có nền tối, chọn trong Cài đặt\n- Ctrl+1 đến Ctrl+9 và Ctrl+Tab để chuyển tài khoản"
+    "version":  "0.4.2",
+    "url":  "https://github.com/tizgm20041/nottica-multi-updates/releases/download/v0.4.2/NotticaMulti-Windows.zip",
+    "sha256":  "54e91213b359183bf254e9b497173904c422858b2f55c0731b1e37780414c854",
+    "notes":  "- Sửa lỗi máy chạy nặng khi mở từ 2 tài khoản Zalo trở lên\n- Giao diện mới, có nền tối trong Cài đặt\n- Ctrl+1 đến Ctrl+9 và Ctrl+Tab để chuyển tài khoản"
 }
